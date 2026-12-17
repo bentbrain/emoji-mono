@@ -30,7 +30,7 @@ experiments so they can share the animation, layout, styling, and tooling.
 
 ## Local development
 
-Use Node.js 22.12 or newer and Bun 1.3.14. Install the workspace dependencies:
+Use Node.js 22.23.4 or newer and Bun 1.4.5. Install the workspace dependencies:
 
 ```sh
 bun install
