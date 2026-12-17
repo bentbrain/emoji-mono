@@ -1,46 +1,19 @@
-# Astro Starter Kit: Basics
+# @repo/astro-shared
 
-```sh
-bun create astro@latest -- --template basics
-```
+Shared Astro code for the emoji apps.
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+| Export                                             | Contents                                                                      |
+| :------------------------------------------------- | :---------------------------------------------------------------------------- |
+| `@repo/astro-shared/astro.config`                  | Astro config that adds Tailwind CSS through `@tailwindcss/vite`               |
+| `@repo/astro-shared/layouts/Layout.astro`          | HTML page shell with the global stylesheet, `/favicon.png` and a `title` prop |
+| `@repo/astro-shared/components/EmojiDisplay.astro` | Bouncing-emoji animation. Pass the variants in the `emojis` prop              |
+| `@repo/astro-shared/tsconfig`                      | Astro strict TypeScript config                                                |
 
-## 🚀 Project Structure
+`EmojiDisplay` moves the emoji at 240 px per second, bounces it off the
+viewport edges and shows a different random entry from `emojis` after each
+bounce. It keeps the emoji inside the viewport when the window resizes.
 
-Inside of your Astro project, you'll see the following folders and files:
+`src/styles/global.css` imports the `@repo/tailwind` theme.
 
-```text
-/
-├── public/
-│   └── favicon.svg
-├── src
-│   ├── assets
-│   │   └── astro.svg
-│   ├── components
-│   │   └── Welcome.astro
-│   ├── layouts
-│   │   └── Layout.astro
-│   └── pages
-│       └── index.astro
-└── package.json
-```
-
-To learn more about the folder structure of an Astro project, refer to [our guide on project structure](https://docs.astro.build/en/basics/project-structure/).
-
-## 🧞 Commands
-
-All commands are run from the root of the project, from a terminal:
-
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `bun install`             | Installs dependencies                            |
-| `bun dev`             | Starts local dev server at `localhost:4321`      |
-| `bun build`           | Build your production site to `./dist/`          |
-| `bun preview`         | Preview your build locally, before deploying     |
-| `bun astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `bun astro -- --help` | Get help using the Astro CLI                     |
-
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+Run `bun run check-types` in this directory to type-check the package with
+`astro check`.
