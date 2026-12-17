@@ -1,15 +1,6 @@
-# ui
+# @repo/ui
 
-To install dependencies:
+Shared UI utilities. `src/lib/utils.ts` exports `cn()`, which joins class names
+with `clsx` and resolves conflicting Tailwind classes with `tailwind-merge`.
 
-```bash
-bun install
-```
-
-To run:
-
-```bash
-bun run index.ts
-```
-
-This project was created using `bun init` in bun v1.3.0. [Bun](https://bun.com) is a fast all-in-one JavaScript runtime.
+`components.json` holds the shadcn/ui settings for this package.
